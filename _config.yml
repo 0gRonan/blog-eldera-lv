@@ -1,0 +1,70 @@
+# ---------------------------------------------------------------
+# LAUNCH SWITCH: keep `false` until the first article is published.
+# false -> <meta robots noindex,nofollow> everywhere + robots.txt Disallow: /
+# true  -> indexable, robots.txt allows crawling and points to sitemap.xml
+# ---------------------------------------------------------------
+launched: false
+
+title: Blogs par senioru drošību un aprūpi
+site_name: Eldera
+description: Raksti par senioru drošību mājās, kritienu noteikšanu un attālinātu uzraudzību — padomi ģimenēm un aprūpes iestādēm.
+lang: lv
+locale: lv_LV
+theme_color: '#1A3A5C'
+url: https://blog.eldera.lv
+baseurl: ''
+main_site: https://eldera.lv
+contact_url: https://eldera.lv/pasutit
+privacy_url: https://eldera.lv/privatuma-politika
+legal_url: https://eldera.lv/juridiska-informacija
+terms_url: https://eldera.lv/pardosanas-un-lietosanas-noteikumi
+legal_entity: 0g Baltics SIA
+legal_lines:
+- Eldera.lv – 0g Baltics SIA
+- Elizabetes iela 31-8, LV-1010 Rīga, Latvija
+contact_email: contact@eldera.lv
+contact_phone: ''
+og_image: /assets/img/og-default.png
+nav:
+- label: Eldera Go
+  url: https://eldera.lv/eldera-go
+- label: Eldera Home
+  url: https://eldera.lv/eldera-home
+- label: Cenas
+  url: https://eldera.lv/cenas
+- label: BUJ
+  url: https://eldera.lv/buj
+- label: Profesionāļiem
+  url: https://eldera.lv/profesionaliem
+t:
+  blog: Blogs
+  home: Sākums
+  nav_label: Navigācija
+  breadcrumbs: Atpakaļceļš
+  skip: Pāriet uz saturu
+  back_to_blog: Uz blogu
+  read_more: Lasīt tālāk
+  empty_title: Drīzumā
+  empty_text: Šeit drīzumā parādīsies raksti par senioru drošību, kritienu noteikšanu un aprūpi mājās.
+  cta_title: Vēlaties uzzināt vairāk par Eldera?
+  cta_text: Eldera brīdina jūsu izvēlētos tuviniekus — tas nav diennakts operatīvais dienests. Pastāstiet, kā varam palīdzēt.
+  cta_button: Pasūtīt
+  footer_tagline: Eldera.lv – 0g Baltics SIA
+  footer_links: Saites
+  footer_operator: Operators
+  privacy: Privātuma politika
+  legal: Juridiskā informācija
+  terms: Pārdošanas un lietošanas noteikumi
+  copyright_owner: 0g Baltics SIA
+  copyright: Visas tiesības aizsargātas.
+  not_found: Lapa nav atrasta.
+permalink: /:title/
+timezone: Europe/Riga
+markdown: kramdown
+future: false
+exclude:
+- README.md
+- LICENSE
+- Gemfile
+- Gemfile.lock
+- node_modules

@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="{{ site.main_site }}" aria-label="Eldera – {{ site.main_site | remove: 'https://' }}">
+      <img src="{{ '/assets/img/logo.webp' | relative_url }}" alt="" width="40" height="37">
+      <span class="logo-word">Eldera</span>
+    </a>
+    <nav class="main-nav" aria-label="{{ site.t.nav_label }}">
+      <a href="{{ '/' | relative_url }}" aria-current="page">{{ site.t.blog }}</a>
+      {%- for item in site.nav %}
+      <a href="{{ item.url }}">{{ item.label }}</a>
+      {%- endfor %}
+    </nav>
+    <a class="btn" href="{{ site.contact_url }}">{{ site.t.cta_button }}</a>
+  </div>
+</header>

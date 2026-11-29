@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<article class="article" itemscope itemtype="https://schema.org/Article">
+  <nav class="crumbs" aria-label="{{ site.t.breadcrumbs }}">
+    <ol>
+      <li><a href="{{ site.main_site }}">{{ site.t.home }}</a></li>
+      <li><a href="{{ '/' | relative_url }}">{{ site.t.blog }}</a></li>
+      <li aria-current="page">{{ page.title }}</li>
+    </ol>
+  </nav>
+  <h1 itemprop="headline">{{ page.title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: '%d.%m.%Y' }}</time></p>
+  {%- if page.image %}
+  {%- assign hero = page.image %}
+  {%- unless hero contains '://' %}{% assign hero = hero | relative_url %}{% endunless %}
+  <img class="hero" src="{{ hero }}" alt="{{ page.image_alt | default: page.title | escape }}" itemprop="image">
+  {%- endif %}
+  <div class="prose" itemprop="articleBody">
+  {{ content }}
+  </div>
+  <aside class="cta">
+    <h2>{{ site.t.cta_title }}</h2>
+    <p>{{ site.t.cta_text }}</p>
+    <a class="btn" href="{{ site.contact_url }}">{{ site.t.cta_button }}</a>
+  </aside>
+</article>
