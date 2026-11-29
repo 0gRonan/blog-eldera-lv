@@ -15,12 +15,16 @@ layout: default
   <li class="post-card">
     {%- if post.image %}
     {%- assign thumb = post.image %}{%- unless thumb contains '://' %}{% assign thumb = thumb | relative_url %}{% endunless %}
-    <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ thumb }}" alt="" loading="lazy"></a>
+    <a class="post-card-image" href="{{ post.url | relative_url }}">
+      <img src="{{ thumb }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy" width="240" height="150">
+    </a>
     {%- endif %}
     <div>
       <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time></p>
       <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-      <p>{{ post.description }}</p>
+      {%- if post.description %}
+      <p class="excerpt">{{ post.description }}</p>
+      {%- endif %}
       <a class="more" href="{{ post.url | relative_url }}">{{ site.t.read_more }} →</a>
     </div>
   </li>

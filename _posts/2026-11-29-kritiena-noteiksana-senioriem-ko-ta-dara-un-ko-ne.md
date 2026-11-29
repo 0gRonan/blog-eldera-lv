@@ -5,8 +5,8 @@ description: "Ko dara kritiena detektors senioriem un ko nespēj: tas palīdz br
 date: 2026-11-29 09:15:00 +0200
 slug: kritiena-noteiksana-senioriem-ko-ta-dara-un-ko-ne
 lang: lv
-image: /assets/img/posts/eldera-go-drosibas-poga-senioriem-rokasspradze.webp
-image_alt: Eldera Go poga ar kritiena noteikšanu uz rokassprādzes
+image: /assets/img/posts/eldera-gimenes-lietotne-bridinajumi.webp
+image_alt: Ģimenes lietotnes brīdinājumu ekrāns
 ---
 
 Daudzi tuvinieki, meklējot kritiena detektoru senioriem, cer uz ierīci, kas pati „redz“ katru kritienu un izsauc palīdzību. Realitāte ir mierīgāka un godīgāka: automātiskā kritiena noteikšana var palīdzēt, ja cilvēks pats nevar nospiest pogu, bet tā nav drošības garantija un nav neatliekamās palīdzības dienests. Skaidri zināt, ko šī funkcija dara un ko nē, ir labākais veids, kā uz to paļauties pareizi.
@@ -17,7 +17,7 @@ Valkājama ierīce, piemēram, [Eldera Go](https://eldera.lv/eldera-go), var atp
 
 Tas ir noderīgi situācijās, kurās laiks ir svarīgs: cilvēks ir nokritis, ir apjucis vai nevar aizsniegt pogu, un tuvinieki par to uzzinātu tikai pēc vairākām stundām. Funkcija strādā fonā — senioram nav jāatceras „ieslēgt detektoru“. Viņam ierīce ir jānēsā un jārūpējas, lai tā ir uzlādēta.
 
-![Ģimenes lietotnes brīdinājumu ekrāns](/assets/img/posts/eldera-gimenes-lietotne-bridinajumi.webp)
+![Eldera Go poga ar kritiena noteikšanu uz rokassprādzes](/assets/img/posts/eldera-go-drosibas-poga-senioriem-rokasspradze.webp)
 
 ## Ko tā nespēj
 
