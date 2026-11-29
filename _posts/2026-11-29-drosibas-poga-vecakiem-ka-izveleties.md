@@ -2,7 +2,7 @@
 layout: post
 title: "Drošības poga vecākiem: kā izvēlēties"
 description: "Kā izvēlēties drošības pogu senioriem, ja vecāki dzīvo vieni: kam nonāk SOS signāls, vai vajag viedtālruni un ko dara kritiena noteikšana."
-date: 2026-11-29 10:00:00 +0200
+date: 2026-11-29 09:00:00 +0200
 slug: drosibas-poga-vecakiem-ka-izveleties
 lang: lv
 image: /assets/img/posts/eldera-go-drosibas-poga-senioriem-rokasspradze.webp

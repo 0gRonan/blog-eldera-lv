@@ -2,7 +2,7 @@
 layout: post
 title: "Kritiena noteikšana senioriem: ko tā dara un ko ne"
 description: "Ko dara kritiena detektors senioriem un ko nespēj: tas palīdz brīdināt tuviniekus, bet neatpazīst katru kritienu un neaizstāj SOS pogu vai zvanu 112."
-date: 2026-11-29 10:15:00 +0200
+date: 2026-11-29 09:15:00 +0200
 slug: kritiena-noteiksana-senioriem-ko-ta-dara-un-ko-ne
 lang: lv
 image: /assets/img/posts/eldera-go-drosibas-poga-senioriem-rokasspradze.webp
