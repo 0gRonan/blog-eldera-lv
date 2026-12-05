@@ -53,6 +53,7 @@ h2{line-height:1.3;color:var(--ink)}
 .footer-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;font-size:1.1rem;margin-bottom:8px}
 .site-footer h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:rgba(255,255,255,.5);margin:0 0 12px}
 .site-footer ul{list-style:none;margin:0;padding:0;line-height:2}
+.footer-facebook{display:inline-flex;align-items:center;gap:8px}
 .muted{color:rgba(255,255,255,.6)}
 main .muted{color:var(--muted)}
 .legal{margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:rgba(255,255,255,.5)}
