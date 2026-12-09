@@ -41,7 +41,7 @@ h2{line-height:1.3;color:var(--ink)}
 .crumbs a{text-decoration:none;font-weight:600;color:var(--ink)}
 .crumbs li[aria-current]{color:var(--fg)}
 .hero{border-radius:12px;margin:20px 0}
-.prose{font-size:18px}
+.prose{font-size:18px}.prose a{overflow-wrap:anywhere}
 .prose h2{margin-top:2em}.prose img{border-radius:8px}
 .prose table{border-collapse:collapse;width:100%}.prose th,.prose td{border:1px solid var(--border);padding:8px 10px;text-align:left}
 .prose blockquote{border-left:4px solid var(--accent);margin:1.5em 0;padding:.2em 1.2em;color:var(--muted)}
