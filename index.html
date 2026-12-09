@@ -1,17 +1,19 @@
 ---
 layout: default
 ---
-<h1>{{ site.title }}</h1>
-<p class="lead">{{ site.description }}</p>
-{% if site.posts.size == 0 %}
+{%- if page.lang == 'ru' and site.i18n.ru -%}{%- assign L = site.i18n.ru -%}{%- else -%}{%- assign L = site -%}{%- endif -%}
+{%- assign lang_posts = site.posts | where: "lang", L.lang -%}
+<h1>{{ L.title }}</h1>
+<p class="lead">{{ L.description }}</p>
+{% if lang_posts.size == 0 %}
 <div class="empty">
-  <h2>{{ site.t.empty_title }}</h2>
-  <p>{{ site.t.empty_text }}</p>
-  <a class="btn" href="{{ site.main_site }}">{{ site.main_site | remove: 'https://' }}</a>
+  <h2>{{ L.t.empty_title }}</h2>
+  <p>{{ L.t.empty_text }}</p>
+  <a class="btn" href="{{ L.main_site }}">{{ L.main_site | remove: 'https://' }}</a>
 </div>
 {% else %}
 <ul class="posts">
-  {%- for post in site.posts %}
+  {%- for post in lang_posts %}
   <li class="post-card">
     {%- if post.image %}
     {%- assign thumb = post.image %}{%- unless thumb contains '://' %}{% assign thumb = thumb | relative_url %}{% endunless %}
@@ -25,7 +27,7 @@ layout: default
       {%- if post.description %}
       <p class="excerpt">{{ post.description }}</p>
       {%- endif %}
-      <a class="more" href="{{ post.url | relative_url }}">{{ site.t.read_more }} →</a>
+      <a class="more" href="{{ post.url | relative_url }}">{{ L.t.read_more }} →</a>
     </div>
   </li>
   {%- endfor %}

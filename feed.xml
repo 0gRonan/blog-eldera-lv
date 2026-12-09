@@ -11,7 +11,8 @@ permalink: /feed.xml
   <id>{{ site.url }}/</id>
   <updated>{% if site.posts.size > 0 %}{{ site.posts.first.date | date_to_xmlschema }}{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</updated>
   <author><name>{{ site.legal_entity | xml_escape }}</name></author>
-  {%- for post in site.posts limit: 30 %}
+  {%- assign lang_posts = site.posts | where: "lang", site.lang -%}
+  {%- for post in lang_posts limit: 30 %}
   <entry>
     <title>{{ post.title | xml_escape }}</title>
     <link href="{{ post.url | prepend: site.url }}" rel="alternate" type="text/html"/>

@@ -1,11 +1,12 @@
 ---
 layout: default
 ---
+{%- if page.lang == 'ru' and site.i18n.ru -%}{%- assign L = site.i18n.ru -%}{%- else -%}{%- assign L = site -%}{%- endif -%}
 <article class="article" itemscope itemtype="https://schema.org/Article">
-  <nav class="crumbs" aria-label="{{ site.t.breadcrumbs }}">
+  <nav class="crumbs" aria-label="{{ L.t.breadcrumbs }}">
     <ol>
-      <li><a href="{{ site.main_site }}">{{ site.t.home }}</a></li>
-      <li><a href="{{ '/' | relative_url }}">{{ site.t.blog }}</a></li>
+      <li><a href="{{ L.main_site }}">{{ L.t.home }}</a></li>
+      <li><a href="{{ L.blog_home | relative_url }}">{{ L.t.blog }}</a></li>
       <li aria-current="page">{{ page.title }}</li>
     </ol>
   </nav>
@@ -20,8 +21,8 @@ layout: default
   {{ content }}
   </div>
   <aside class="cta">
-    <h2>{{ site.t.cta_title }}</h2>
-    <p>{{ site.t.cta_text }}</p>
-    <a class="btn" href="{{ site.contact_url }}">{{ site.t.cta_button }}</a>
+    <h2>{{ L.t.cta_title }}</h2>
+    <p>{{ L.t.cta_text }}</p>
+    <a class="btn" href="{{ L.contact_url }}">{{ L.t.cta_button }}</a>
   </aside>
 </article>

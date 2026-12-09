@@ -1,11 +1,12 @@
+{%- if page.lang == 'ru' and site.i18n.ru -%}{%- assign L = site.i18n.ru -%}{%- else -%}{%- assign L = site -%}{%- endif -%}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <a class="footer-brand" href="{{ site.main_site }}" aria-label="Eldera – {{ site.main_site | remove: 'https://' }}">
+      <a class="footer-brand" href="{{ L.main_site }}" aria-label="Eldera – {{ L.main_site | remove: 'https://' }}">
         <img class="footer-logo" src="{{ '/assets/img/logo.webp' | relative_url }}" alt="" width="40" height="37">
         <span>Eldera</span>
       </a>
-      <p class="muted">{{ site.t.footer_tagline }}</p>
+      <p class="muted">{{ L.t.footer_tagline }}</p>
       <p>
         <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
         {%- if site.contact_phone and site.contact_phone != '' %}<br>
@@ -13,34 +14,34 @@
         {%- endif %}
       </p>
       <p>
-        <a class="footer-facebook" href="https://www.facebook.com/eldera.latvija" target="_blank" rel="noopener" aria-label="Eldera Facebook lapa (atveras jaunā cilnē)">
+        <a class="footer-facebook" href="https://www.facebook.com/eldera.latvija" target="_blank" rel="noopener" aria-label="{{ L.t.follow_fb_aria }}">
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
             <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
           </svg>
-          <span>Sekojiet mums Facebook</span>
+          <span>{{ L.t.follow_fb }}</span>
         </a>
       </p>
     </div>
     <div>
-      <h2>{{ site.t.footer_links }}</h2>
+      <h2>{{ L.t.footer_links }}</h2>
       <ul>
-        <li><a href="{{ site.main_site }}">{{ site.main_site | remove: 'https://' }}</a></li>
-        <li><a href="{{ '/' | relative_url }}">{{ site.t.blog }}</a></li>
-        <li><a href="{{ site.contact_url }}">{{ site.t.cta_button }}</a></li>
-        <li><a href="{{ site.privacy_url }}">{{ site.t.privacy }}</a></li>
-        {%- if site.legal_url and site.legal_url != '' %}
-        <li><a href="{{ site.legal_url }}">{{ site.t.legal }}</a></li>
+        <li><a href="{{ L.main_site }}">{{ L.main_site | remove: 'https://' }}</a></li>
+        <li><a href="{{ L.blog_home | relative_url }}">{{ L.t.blog }}</a></li>
+        <li><a href="{{ L.contact_url }}">{{ L.t.cta_button }}</a></li>
+        <li><a href="{{ L.privacy_url }}">{{ L.t.privacy }}</a></li>
+        {%- if L.legal_url and L.legal_url != '' %}
+        <li><a href="{{ L.legal_url }}">{{ L.t.legal }}</a></li>
         {%- endif %}
-        {%- if site.terms_url and site.terms_url != '' %}
-        <li><a href="{{ site.terms_url }}">{{ site.t.terms }}</a></li>
+        {%- if L.terms_url and L.terms_url != '' %}
+        <li><a href="{{ L.terms_url }}">{{ L.t.terms }}</a></li>
         {%- endif %}
       </ul>
     </div>
     <div>
-      <h2>{{ site.t.footer_operator }}</h2>
+      <h2>{{ L.t.footer_operator }}</h2>
       <p class="muted">{{ site.legal_entity }}
       {%- for line in site.legal_lines %}<br>{{ line }}{% endfor %}</p>
     </div>
   </div>
-  <div class="wrap legal">© {{ 'now' | date: '%Y' }} {{ site.t.copyright_owner | default: site.legal_entity }}. {{ site.t.copyright }}</div>
+  <div class="wrap legal">© {{ 'now' | date: '%Y' }} {{ L.t.copyright_owner | default: site.legal_entity }}. {{ L.t.copyright }}</div>
 </footer>

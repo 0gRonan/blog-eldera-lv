@@ -13,6 +13,7 @@ locale: lv_LV
 theme_color: '#1A3A5C'
 url: https://blog.eldera.lv
 baseurl: ''
+blog_home: /
 main_site: https://eldera.lv
 contact_url: https://eldera.lv/pasutit
 privacy_url: https://eldera.lv/privatuma-politika
@@ -58,6 +59,56 @@ t:
   copyright_owner: 0g Baltics SIA
   copyright: Visas tiesības aizsargātas.
   not_found: Lapa nav atrasta.
+  follow_fb: Sekojiet mums Facebook
+  follow_fb_aria: Eldera Facebook lapa (atveras jaunā cilnē)
+# Russian section (/ru/): pages and posts with `lang: ru` use these values.
+i18n:
+  ru:
+    lang: ru
+    title: Блог о безопасности и заботе о пожилых
+    description: Статьи о безопасности пожилых людей дома, определении падений и деликатной поддержке — советы для семей.
+    locale: ru_RU
+    blog_home: /ru/
+    main_site: https://eldera.lv/ru
+    contact_url: https://eldera.lv/ru/pasutit
+    privacy_url: https://eldera.lv/ru/privatuma-politika
+    legal_url: https://eldera.lv/ru/juridiska-informacija
+    terms_url: https://eldera.lv/ru/pardosanas-un-lietosanas-noteikumi
+    nav:
+    - label: Eldera Go
+      url: https://eldera.lv/ru/eldera-go
+    - label: Eldera Home
+      url: https://eldera.lv/ru/eldera-home
+    - label: Цены
+      url: https://eldera.lv/ru/cenas
+    - label: Вопросы
+      url: https://eldera.lv/ru/buj
+    - label: Для организаций
+      url: https://eldera.lv/ru/profesionaliem
+    t:
+      blog: Блог
+      home: Главная
+      nav_label: Навигация
+      breadcrumbs: Навигационная цепочка
+      skip: Перейти к содержанию
+      back_to_blog: В блог
+      read_more: Читать далее
+      empty_title: Скоро
+      empty_text: Здесь скоро появятся статьи о безопасности пожилых людей и заботе о них дома.
+      cta_title: Хотите узнать больше об Eldera?
+      cta_text: Eldera оповещает выбранных вами близких — это не круглосуточная диспетчерская служба. Расскажите, чем мы можем помочь.
+      cta_button: Предзаказ
+      footer_tagline: Eldera.lv – 0g Baltics SIA
+      footer_links: Ссылки
+      footer_operator: Оператор
+      privacy: Политика конфиденциальности
+      legal: Юридическая информация
+      terms: Условия продажи и использования
+      copyright_owner: 0g Baltics SIA
+      copyright: Все права защищены.
+      not_found: Страница не найдена.
+      follow_fb: Следите за нами в Facebook
+      follow_fb_aria: Страница Eldera в Facebook (откроется в новой вкладке)
 permalink: /:title/
 timezone: Europe/Riga
 markdown: kramdown
