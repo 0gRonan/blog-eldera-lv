@@ -1,0 +1,24 @@
+# Blogs par senioru drošību un aprūpi
+
+> Raksti par senioru drošību mājās, kritienu noteikšanu un attālinātu uzraudzību — padomi ģimenēm un aprūpes iestādēm.
+
+Language: Latviešu (lv). Site: https://blog.eldera.lv/
+
+## English summary
+
+Eldera blog (Latvian) — articles on senior safety at home, fall detection and remote monitoring, with advice for families and care facilities.
+
+## Contact
+
+- Email: contact@eldera.lv
+
+## Key pages
+
+- [Blogs par senioru drošību un aprūpi](https://blog.eldera.lv/): Raksti par senioru drošību mājās, kritienu noteikšanu un attālinātu uzraudzību — padomi ģimenēm un aprūpes iestādēm.
+- [Блог о безопасности и заботе о пожилых](https://blog.eldera.lv/ru/): Статьи о безопасности пожилых людей дома, определении падений и деликатной поддержке — советы для семей.
+- [Ledusskapis un vecāku veselība: ko stāsta ikdienas paradumi | Blogs par senioru drošību un aprūpi](https://blog.eldera.lv/ledusskapis-un-vecaku-veseliba/): Kā vienkāršs ledusskapja durvju sensors var palīdzēt pamanīt, ka mainās vienatnē dzīvojoša vecāka ikdienas paradumi. Bez kamerām un bez novērošanas.
+- [Холодильник и здоровье родителей: о чём говорят привычки | Блог о безопасности и заботе о пожилых](https://blog.eldera.lv/ru/holodilnik-i-zdorovye-roditeley/): Как простой датчик на дверце холодильника может помочь заметить, что привычки пожилого родителя, живущего одного, меняются. Без камер и без слежки.
+- [Kritiena noteikšana senioriem: ko tā dara un ko ne | Blogs par senioru drošību un aprūpi](https://blog.eldera.lv/kritiena-noteiksana-senioriem-ko-ta-dara-un-ko-ne/): Ko dara kritiena detektors senioriem un ko nespēj: tas palīdz brīdināt tuviniekus, bet neatpazīst katru kritienu un neaizstāj SOS pogu vai zvanu 112.
+- [Drošības poga vecākiem: kā izvēlēties | Blogs par senioru drošību un aprūpi](https://blog.eldera.lv/drosibas-poga-vecakiem-ka-izveleties/): Kā izvēlēties drošības pogu senioriem, ja vecāki dzīvo vieni: kam nonāk SOS signāls, vai vajag viedtālruni un ko dara kritiena noteikšana.
+- [Senioru aprūpes iestāžu uzraudzības sistēmas: drošība un efektivitāte | Blogs par senioru drošību un aprūpi](https://blog.eldera.lv/senioru-aprupes-uzraudzibas-sistemas/): Ceļvedis aprūpes iestādēm par uzraudzības sistēmu ieviešanu. Kā uzlabot iemītnieku drošību un optimizēt personāla darbu.
+- [Kā attālināti uzraudzīt vecāka gadagājuma vecākus (Pilns ceļvedis) | Blogs par senioru drošību un aprūpi](https://blog.eldera.lv/attalinata-senioru-uzraudziba/): Pilns ceļvedis par to, kā nodrošināt vecāku drošību un mieru ar modernām tehnoloģijām, pat ja dzīvojat tālu no viņiem.
